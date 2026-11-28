@@ -75,10 +75,16 @@ reviewer feedback and additional testing.
 - Technical Documentation
 - Retesting
 
-## Academic Integrity
 
-This repository showcases the skills, methodology,
+## Portfolio Scope
+
+This repository showcases the skills, testing methodology,
 and outcomes of my completed QA training project.
 
-Original course materials, predefined test cases,
-and assignment solutions are not publicly distributed.
+Selected bug reports and supporting visual evidence
+demonstrate my practical experience in software testing
+and defect documentation.
+
+The complete project submission and original course
+materials are not included.
+
