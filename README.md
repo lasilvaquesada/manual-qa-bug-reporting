@@ -64,6 +64,21 @@ The project was successfully accepted following
 reviewer feedback and additional testing.
 
 
+## Project Review & Acceptance
+
+The project was reviewed and accepted by a TripleTen
+QA project reviewer on November 1, 2026.
+
+The review highlighted my ability to:
+
+- Execute test cases accurately and thoroughly.
+- Demonstrate a solid understanding of bug reporting.
+- Utilize Jira for defect tracking and management.
+- Incorporate reviewer feedback and perform additional testing.
+
+<img width="1076" height="395" alt="project-1-acceptance" src="https://github.com/user-attachments/assets/60470cb2-22f3-4f94-b863-e0d9c8594630" />
+
+
 ## Sample Bug Reports
 
 The following selected bug reports demonstrate my ability to
