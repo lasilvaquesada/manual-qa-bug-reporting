@@ -63,6 +63,24 @@ Each bug report included:
 The project was successfully accepted following
 reviewer feedback and additional testing.
 
+
+## Sample Bug Reports
+
+The following selected bug reports demonstrate my ability to
+identify, reproduce, and document software defects using
+structured reporting and supporting visual evidence.
+
+| Bug ID | Defect Summary | Testing Focus | Evidence |
+| --- | --- | --- | --- |
+| [S1P-4](sample-bug-reports/S1P-4.md) | Subway station search fails | Search functionality | Screenshot |
+| [S1P-5](sample-bug-reports/S1P-5.md) | Map fails to zoom in on the address pin | Map functionality | Screenshot |
+| [S1P-7](sample-bug-reports/S1P-7.md) | Map objects option fails to appear | UI interaction | Video recording |
+
+Each sample preserves the original Jira bug report,
+including reproduction steps, expected results, actual
+results, testing environment, and supporting visual evidence.
+
+
 ## Skills Demonstrated
 
 - Manual Software Testing
